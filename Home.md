@@ -21,8 +21,10 @@ Some example:
 
 <b><a href="https://userstyles.org/styles/116884/google-multi-columns-dark-and-gray-v-49-5">GooGle - Multi-Columns Dark and Gray</a></b>
 
-Many of my Userstyle are published on Userstyles.World [USw] too :
+Many of my Userstyle are published on **Userstyles.World [USw]** too:
+
 <b><a href="https://userstyles.world/user/decembre">Decembre [Userstyles.World [USw]</a></b>
+
 It's a new site with a great accessibility and no limitation in size for the userstyle posted.
 
 
@@ -49,5 +51,5 @@ I publish my GM tweaks/ Backup here:
 <b>> <a href="http://www.flickr.com/groups/portrait_face/pool/?thumb=1#">Portrait★Faces</a></b>
 <b>> <a href="http://www.flickr.com/groups/portrait_faces_open_minded_/pool/?thumb=1#">Portrait★Faces★Open Minded</a></b>
 
-Other infos for userscripts i use and backup:
+### Other infos for userscripts i use and backup:
 <a href="https://gist.github.com/[decembre](https://gist.github.com/decembre)">decembre [gist.github]</a>

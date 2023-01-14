@@ -1,4 +1,4 @@
-Welcome to the Userstyles and Firefox-tweaks wiki.
+Welcome to the Userstyles and Firefox tweaks wiki.
 
 I build Userstyles principally for :
 - Firefox.
@@ -41,7 +41,7 @@ By  example:
 Some my userstyles are published here too, by example: 
 - <b><a href="https://greasyfork.org/fr/scripts/392259-flickr-widescreen-bigone-v-194-userstyle">Flickr WideScreen - BigONE</a></b>
 
-I publish my tweaks here:
+I publish my GM tweaks/ Backup here:
 <b><a href="http://pastebin.com/u/decembre">Decembre's Pastebin</a></b>
 
 I spend a lot of time on Userstyles but too:

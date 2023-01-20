@@ -1,7 +1,7 @@
 # Welcome to the Userstyles and Firefox tweaks wiki.
 
 ### I build Userstyles principally for :
-- Firefox.
+- Firefox / Waterfox Classic.
 - WideScreen (1920x1080) adaptation (More things in the window, less scrolling)
 - Dark Gray style (better for night surfing)
 - Site Navigation (Tweaks its Interface by moving many things)
@@ -31,7 +31,11 @@ It's a new site with a great accessibility and no limitation in size for the use
 ## I use too some useful things like... Addon / extensions:
 ### FireFox Addons :
 <b><a href="https://addons.mozilla.org/en-US/firefox/collections/decembre/favorites/">Decembre Favorite Add-ons</a></b>
-
+### Bookmarklets
+Read:  
+<a href="https://www.squarefree.com/bookmarklets/">[Bookmarklets Home - by [Jesse Ruderman 2000-2007]</a>  
+Useful addon to use with them:  
+[Bookmarklets context menu by Mems](https://addons.mozilla.org/en-US/firefox/addon/bookmarklets-context-menu/ "Bookmarklets context menu by Mems")
 ### Userscripts :
 <b><a href="https://greasyfork.org/fr/scripts?per_page=100&amp;set=100&amp;sort=updated">Decembre - My Favoris [GreasyFork]</a></b>
 Just for info (deprecated):
@@ -46,7 +50,7 @@ By  example:
 I publish my GM tweaks/ Backup here:
 <b><a href="http://pastebin.com/u/decembre">Decembre's Pastebin</a></b>
 
-### I spend a lot of time on Userstyles but too:
+### I spend a lot of time on Flickr but too:
 - <b>Flickr</b> and my pools in it:
 <b>> <a href="http://www.flickr.com/groups/portrait_face/pool/?thumb=1#">Portrait★Faces</a></b>
 <b>> <a href="http://www.flickr.com/groups/portrait_faces_open_minded_/pool/?thumb=1#">Portrait★Faces★Open Minded</a></b>

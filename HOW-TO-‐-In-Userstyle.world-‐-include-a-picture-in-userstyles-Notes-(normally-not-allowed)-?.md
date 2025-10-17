@@ -4,6 +4,15 @@ But i show on userstyle which have them in it:
 
 <a href="https://userstyles.world/style/6817/default-slug">YouTube: Styled by misspent</a>
 
+Example of Userstyles with have Gif Screenshots in Notes:
+
+YouTube: Styled by misspent<a href="https://userstyles.world/style/6817/default-slug">YouTube: Styled by misspent</a>
+
+It Use this code to add GIF in its Notes section:
+
+`<img src="/proxy?link=https://user-images.githubusercontent.com/78914154/230607792-18bb785f-9bb3-4839-a5f9-6cf08cb143d7.gif&amp;type=style&amp;id=6817" loading="lazy" alt="Home Page - Highly Configurable  Edited">`
+
+
 I found a way in a Stackoverflow post:
 
 https://stackoverflow.com/a/64181920/1575830
